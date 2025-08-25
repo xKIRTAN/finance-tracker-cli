@@ -6,7 +6,6 @@ It helps you **manage income, expenses, and budgets**, while providing **visual 
 ---
 
 ## 🚀 Features
-- 🔐 **User Accounts** with secure password hashing  
 - ➕ Add & view **income and expenses**  
 - 📊 Set & track **monthly budgets** automatically  
 - 🧾 Generate **budget reports** showing spending, savings, and usage %  
@@ -46,7 +45,7 @@ finance-tracker/
 3. Install required packages directly:
 
    ```bash
-   pip install matplotlib bcrypt
+   pip install matplotlib
    ```
 
 ---
